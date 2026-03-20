@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "character_id": "panda",
+    "version": "1.0.0",
+    "canvas": {
+      "width": 1024,
+      "height": 1024
+    },
+    "view": "front",
+    "unit": "px"
+  },
+  "export_rules": {
+    "background": "transparent",
+    "outline": "single clean vector stroke",
+    "effects": [
+      "no blur",
+      "no raster shadow baked into body",
+      "no clipping masks that break lottie export"
+    ],
+    "max_groups": 24
+  },
+  "required_layers": [
+    {
+      "id": "shadow",
+      "z": 0,
+      "pivot": {
+        "x": 512,
+        "y": 892
+      },
+      "animated": false
+    },
+    {
+      "id": "body",
+      "z": 1,
+      "pivot": {
+        "x": 512,
+        "y": 650
+      },
+      "animated": true
+    },
+    {
+      "id": "leg_left",
+      "z": 2,
+      "pivot": {
+        "x": 430,
+        "y": 742
+      },
+      "animated": true
+    },
+    {
+      "id": "leg_right",
+      "z": 2,
+      "pivot": {
+        "x": 594,
+        "y": 742
+      },
+      "animated": true
+    },
+    {
+      "id": "arm_left",
+      "z": 3,
+      "pivot": {
+        "x": 404,
+        "y": 558
+      },
+      "animated": true
+    },
+    {
+      "id": "arm_right",
+      "z": 3,
+      "pivot": {
+        "x": 620,
+        "y": 558
+      },
+      "animated": true
+    },
+    {
+      "id": "tail",
+      "z": 3,
+      "pivot": {
+        "x": 718,
+        "y": 666
+      },
+      "animated": true
+    },
+    {
+      "id": "head",
+      "z": 4,
+      "pivot": {
+        "x": 512,
+        "y": 326
+      },
+      "animated": true
+    },
+    {
+      "id": "ear_left",
+      "z": 5,
+      "pivot": {
+        "x": 330,
+        "y": 150
+      },
+      "animated": true
+    },
+    {
+      "id": "ear_right",
+      "z": 5,
+      "pivot": {
+        "x": 694,
+        "y": 150
+      },
+      "animated": true
+    },
+    {
+      "id": "brow_left",
+      "z": 6,
+      "pivot": {
+        "x": 430,
+        "y": 250
+      },
+      "animated": true
+    },
+    {
+      "id": "brow_right",
+      "z": 6,
+      "pivot": {
+        "x": 594,
+        "y": 250
+      },
+      "animated": true
+    },
+    {
+      "id": "eye_left",
+      "z": 7,
+      "pivot": {
+        "x": 430,
+        "y": 336
+      },
+      "animated": true
+    },
+    {
+      "id": "eye_right",
+      "z": 7,
+      "pivot": {
+        "x": 594,
+        "y": 336
+      },
+      "animated": true
+    },
+    {
+      "id": "eyelid_left",
+      "z": 8,
+      "pivot": {
+        "x": 430,
+        "y": 330
+      },
+      "animated": true
+    },
+    {
+      "id": "eyelid_right",
+      "z": 8,
+      "pivot": {
+        "x": 594,
+        "y": 330
+      },
+      "animated": true
+    },
+    {
+      "id": "mouth",
+      "z": 9,
+      "pivot": {
+        "x": 512,
+        "y": 430
+      },
+      "animated": true
+    },
+    {
+      "id": "cheek_left",
+      "z": 9,
+      "pivot": {
+        "x": 360,
+        "y": 410
+      },
+      "animated": false
+    },
+    {
+      "id": "cheek_right",
+      "z": 9,
+      "pivot": {
+        "x": 664,
+        "y": 410
+      },
+      "animated": false
+    },
+    {
+      "id": "highlight_face",
+      "z": 10,
+      "pivot": {
+        "x": 512,
+        "y": 350
+      },
+      "animated": false
+    }
+  ],
+  "naming_rules": {
+    "file_name": "panda_master_front_v{major}.svg",
+    "layer_prefix": "panda_",
+    "variant_examples": [
+      "neutral",
+      "happy",
+      "sleepy",
+      "thinking"
+    ]
+  }
+}

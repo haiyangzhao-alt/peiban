@@ -1,0 +1,71 @@
+{
+  "packageName": "panda-codex-resource-pack",
+  "version": "0.1.0",
+  "character": {
+    "id": "panda",
+    "name": "Panda",
+    "personality": [
+      "gentle",
+      "healing",
+      "patient",
+      "emotionally_comforting"
+    ],
+    "visual": {
+      "primaryFur": "#F5F0E4",
+      "secondaryFur": "#2F2628",
+      "accentBlush": "#F6C1AE",
+      "bodyStyle": "compact_chubby",
+      "eyeStyle": "big_round_kind",
+      "smileStyle": "warm_small_smile"
+    }
+  },
+  "sourceImages": [
+    "originals/panda_asset_sheet_dark.png",
+    "originals/panda_asset_sheet_light.png"
+  ],
+  "referenceAssets": {
+    "mascot": "reference/crops/panda_main_mascot.png",
+    "expressions": {
+      "happy": "reference/expressions/happy.png",
+      "sad": "reference/expressions/sad.png",
+      "thinking": "reference/expressions/thinking.png",
+      "sleepy": "reference/expressions/sleepy.png",
+      "surprised": "reference/expressions/surprised.png",
+      "blush": "reference/expressions/blush.png"
+    },
+    "actions": {
+      "idle": "reference/actions/idle.png",
+      "wave": "reference/actions/wave.png",
+      "sit": "reference/actions/sit.png",
+      "sleep": "reference/actions/sleep.png",
+      "play": "reference/actions/play.png",
+      "eat_bamboo": "reference/actions/eat_bamboo.png"
+    },
+    "walkFrames": [
+      "reference/crops/walk_frames/walk_frame_01.png",
+      "reference/crops/walk_frames/walk_frame_02.png",
+      "reference/crops/walk_frames/walk_frame_03.png",
+      "reference/crops/walk_frames/walk_frame_04.png",
+      "reference/crops/walk_frames/walk_frame_05.png",
+      "reference/crops/walk_frames/walk_frame_06.png",
+      "reference/crops/walk_frames/walk_frame_07.png",
+      "reference/crops/walk_frames/walk_frame_08.png"
+    ],
+    "room": {
+      "homeCard": "reference/room/home_room_card.png",
+      "roomAssetsStrip": "reference/room/room_assets_strip.png"
+    }
+  },
+  "integrationTargets": [
+    "React Native",
+    "Expo",
+    "Web",
+    "Lottie placeholder",
+    "Sprite animation"
+  ],
+  "limitations": [
+    "These assets were cropped from illustrative AI-generated sheets.",
+    "No true SVG layers, no real Lottie JSON, and no production sprite metadata were present in the source images.",
+    "Files in src/ and manifests/ are coding stubs and references for Codex, not final animation exports."
+  ]
+}

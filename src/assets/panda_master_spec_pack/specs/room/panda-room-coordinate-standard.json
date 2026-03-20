@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "room_id": "panda_home_room",
+    "version": "1.0.0",
+    "coordinate_system": "2d_top_left_origin"
+  },
+  "canvas": {
+    "width": 1170,
+    "height": 2532
+  },
+  "safe_area": {
+    "x": 0,
+    "y": 120,
+    "width": 1170,
+    "height": 2192
+  },
+  "floor_line_y": 1760,
+  "walkable_area": [
+    {
+      "id": "main_floor",
+      "polygon": [
+        [
+          120,
+          1240
+        ],
+        [
+          1040,
+          1240
+        ],
+        [
+          1090,
+          1780
+        ],
+        [
+          70,
+          1780
+        ]
+      ]
+    },
+    {
+      "id": "rug_zone",
+      "polygon": [
+        [
+          360,
+          1340
+        ],
+        [
+          810,
+          1340
+        ],
+        [
+          860,
+          1660
+        ],
+        [
+          310,
+          1660
+        ]
+      ]
+    }
+  ],
+  "spawn_points": [
+    {
+      "id": "default",
+      "x": 775,
+      "y": 1510
+    },
+    {
+      "id": "chat_entry",
+      "x": 620,
+      "y": 1540
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "sofa",
+      "x": 270,
+      "y": 1260,
+      "radius": 120,
+      "action": "sit"
+    },
+    {
+      "id": "plant",
+      "x": 465,
+      "y": 1160,
+      "radius": 70,
+      "action": "look"
+    },
+    {
+      "id": "toy_area",
+      "x": 640,
+      "y": 1490,
+      "radius": 110,
+      "action": "interact"
+    },
+    {
+      "id": "window",
+      "x": 760,
+      "y": 980,
+      "radius": 120,
+      "action": "look"
+    },
+    {
+      "id": "sleep_mat",
+      "x": 860,
+      "y": 1530,
+      "radius": 110,
+      "action": "sleep"
+    }
+  ],
+  "depth_sort": [
+    {
+      "id": "back_wall",
+      "y": 900
+    },
+    {
+      "id": "sofa",
+      "y": 1280
+    },
+    {
+      "id": "table",
+      "y": 1450
+    },
+    {
+      "id": "panda",
+      "y": "feet_y"
+    },
+    {
+      "id": "front_decor",
+      "y": 1750
+    }
+  ],
+  "collision_boxes": [
+    {
+      "id": "sofa_box",
+      "x": 150,
+      "y": 1120,
+      "w": 290,
+      "h": 170
+    },
+    {
+      "id": "table_box",
+      "x": 520,
+      "y": 1380,
+      "w": 250,
+      "h": 120
+    },
+    {
+      "id": "shelf_box",
+      "x": 880,
+      "y": 980,
+      "w": 170,
+      "h": 420
+    }
+  ]
+}

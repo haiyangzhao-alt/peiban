@@ -1,0 +1,67 @@
+{
+  "model": "gpt-image-1.5",
+  "size": "1024x1024",
+  "quality": "high",
+  "background": "white",
+  "output_format": "png",
+  "sourceOutputRoot": "generated/openai/animal-images",
+  "assetOutputRoot": "src/assets/generated/animals",
+  "stylePrompt": "Create a premium mascot character for a mobile AI companion app.\n\nStyle requirements:\n- cute animated-series style\n- large round head and round face\n- small body with clear silhouette\n- soft warm color palette\n- expressive eyes and gentle facial emotion\n- clean vector-friendly shapes\n- simple outlines\n- minimal texture\n- consistent character design system across all animals\n- suitable for later SVG separation and Lottie animation\n- front-facing or slight 3/4 view\n- full body\n- centered composition\n- plain white background\n- no environment background\n- no text\n- no watermark\n- no frame\n- no extra objects unless explicitly requested\n\nRigging and animation requirements:\n- head clearly separable from body\n- left and right arms clearly separable\n- left and right legs clearly separable\n- tail separable if present\n- props separable if present\n- avoid complex overlapping limbs\n- avoid highly detailed fur\n- avoid dramatic lighting\n- keep the shape language simple, rounded, and production-friendly",
+  "actionPrompts": {
+    "idle": "Pose and action:\n- idle pose\n- relaxed standing posture\n- gentle breathing feeling\n- friendly neutral smile\n- balanced symmetrical pose\n- suitable for looping idle animation",
+    "wave": "Pose and action:\n- waving with one arm\n- cheerful greeting\n- open smile\n- body slightly tilted\n- arm clearly separated from torso\n- suitable for looping greeting animation",
+    "read": "Pose and action:\n- holding and reading a small book\n- focused but cute expression\n- calm posture\n- book clearly separated from hands and body\n- suitable for reading animation",
+    "rest": "Pose and action:\n- sleepy resting pose\n- cozy expression\n- half-closed eyes\n- relaxed body posture\n- suitable for looping rest animation",
+    "play": "Pose and action:\n- playful pose\n- light jump or reaching gesture\n- excited smile\n- dynamic but clean silhouette\n- suitable for looping play animation"
+  },
+  "animals": [
+    {
+      "id": "panda",
+      "name": "Panda",
+      "actions": ["idle", "wave", "read", "rest", "play"],
+      "characterPrompt": "Create a cute panda mascot for a mobile AI companion app.\n\nCharacter identity:\n- panda\n- gentle, healing, patient\n- emotionally comforting companion\n- soft black ears\n- cream white fur\n- kind sleepy eyes\n- warm small smile\n- slightly chubby small body\n- peaceful and trustworthy feeling\n\nUse the shared mascot style and keep the design highly suitable for SVG separation and Lottie animation."
+    },
+    {
+      "id": "dog",
+      "name": "Dog",
+      "actions": ["idle", "wave", "read", "rest", "play"],
+      "characterPrompt": "Create a cute dog mascot for a mobile AI companion app.\n\nCharacter identity:\n- dog\n- loyal, cheerful, encouraging\n- warm beige fur\n- floppy ears\n- bright friendly eyes\n- happy smile\n- compact playful body\n- energetic tail\n- upbeat and dependable feeling\n\nUse the shared mascot style and keep the design highly suitable for SVG separation and Lottie animation."
+    },
+    {
+      "id": "owl",
+      "name": "Owl",
+      "actions": ["idle", "wave", "read", "rest", "play"],
+      "characterPrompt": "Create a cute owl mascot for a mobile AI companion app.\n\nCharacter identity:\n- owl\n- wise, calm, observant\n- large thoughtful eyes\n- soft brown and cream feathers\n- round face with subtle feather tufts\n- small neat wings\n- scholarly but cute feeling\n- intelligent and emotionally stable presence\n\nUse the shared mascot style and keep the design highly suitable for SVG separation and Lottie animation."
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "actions": ["idle", "wave", "read", "rest", "play"],
+      "characterPrompt": "Create a cute fox mascot for a mobile AI companion app.\n\nCharacter identity:\n- fox\n- clever, emotionally perceptive, elegant\n- orange fur\n- white cheeks\n- fluffy tail\n- bright intelligent eyes\n- calm confident smile\n- compact body\n- smart and emotionally aware feeling\n\nUse the shared mascot style and keep the design highly suitable for SVG separation and Lottie animation."
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger",
+      "actions": ["idle", "wave", "read", "rest", "play"],
+      "characterPrompt": "Create a cute tiger mascot for a mobile AI companion app.\n\nCharacter identity:\n- tiger\n- brave, protective, confident\n- orange fur with simple dark stripes\n- rounded face\n- confident eyebrows\n- gentle heroic smile\n- sturdy compact body\n- strong but cute feeling\n- protective companion energy\n\nUse the shared mascot style and keep the design highly suitable for SVG separation and Lottie animation."
+    },
+    {
+      "id": "cat",
+      "name": "Cat",
+      "actions": ["idle", "wave", "read", "rest", "play"],
+      "characterPrompt": "Create a cute cat mascot for a mobile AI companion app.\n\nCharacter identity:\n- cat\n- intuitive, soft, quietly affectionate\n- cream or golden fur\n- triangular ears\n- relaxed half-closed eyes\n- elegant tail\n- graceful compact body\n- calm and emotionally sensitive feeling\n\nUse the shared mascot style and keep the design highly suitable for SVG separation and Lottie animation."
+    },
+    {
+      "id": "rabbit",
+      "name": "Rabbit",
+      "actions": ["idle", "wave", "read", "rest", "play"],
+      "characterPrompt": "Create a cute rabbit mascot for a mobile AI companion app.\n\nCharacter identity:\n- rabbit\n- gentle, shy, comforting\n- pastel white and pink palette\n- long soft ears\n- innocent round eyes\n- tiny nose\n- fluffy small body\n- sweet and safe emotional feeling\n\nUse the shared mascot style and keep the design highly suitable for SVG separation and Lottie animation."
+    },
+    {
+      "id": "dolphin",
+      "name": "Dolphin",
+      "actions": ["idle", "wave", "read", "rest", "play"],
+      "characterPrompt": "Create a cute dolphin mascot for a mobile AI companion app.\n\nCharacter identity:\n- dolphin\n- optimistic, playful, uplifting\n- smooth blue body\n- rounded friendly face adapted to dolphin features\n- joyful eyes\n- curved smile\n- soft fin shapes\n- flowing cute silhouette\n- bright and emotionally refreshing feeling\n\nUse the shared mascot style and keep the design highly suitable for SVG separation and Lottie animation."
+    }
+  ]
+}

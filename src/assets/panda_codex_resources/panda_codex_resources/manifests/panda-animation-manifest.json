@@ -1,0 +1,47 @@
+{
+  "idle": {
+    "type": "single_frame_reference",
+    "ref": "reference/actions/idle.png",
+    "recommendedImplementation": "gentle breathing + blink"
+  },
+  "wave": {
+    "type": "single_frame_reference",
+    "ref": "reference/actions/wave.png",
+    "recommendedImplementation": "arm sway 600ms loop x2"
+  },
+  "sit": {
+    "type": "single_frame_reference",
+    "ref": "reference/actions/sit.png",
+    "recommendedImplementation": "sit settle 400ms"
+  },
+  "sleep": {
+    "type": "single_frame_reference",
+    "ref": "reference/actions/sleep.png",
+    "recommendedImplementation": "slow breathing 1600ms loop"
+  },
+  "play": {
+    "type": "single_frame_reference",
+    "ref": "reference/actions/play.png",
+    "recommendedImplementation": "body bounce 500ms"
+  },
+  "eat_bamboo": {
+    "type": "single_frame_reference",
+    "ref": "reference/actions/eat_bamboo.png",
+    "recommendedImplementation": "mouth chew 700ms loop"
+  },
+  "walk": {
+    "type": "frame_sequence",
+    "frames": [
+      "reference/crops/walk_frames/walk_frame_01.png",
+      "reference/crops/walk_frames/walk_frame_02.png",
+      "reference/crops/walk_frames/walk_frame_03.png",
+      "reference/crops/walk_frames/walk_frame_04.png",
+      "reference/crops/walk_frames/walk_frame_05.png",
+      "reference/crops/walk_frames/walk_frame_06.png",
+      "reference/crops/walk_frames/walk_frame_07.png",
+      "reference/crops/walk_frames/walk_frame_08.png"
+    ],
+    "fps": 8,
+    "loop": true
+  }
+}

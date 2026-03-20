@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>panda_master_front_v1</title>
+  <g id="panda_shadow"><ellipse cx="512" cy="900" rx="230" ry="42" fill="#d8d8d8"/></g>
+  <g id="panda_body"><ellipse cx="512" cy="650" rx="220" ry="240" fill="#f6f0e4" stroke="#3b2d2d" stroke-width="16"/></g>
+  <g id="panda_leg_left"><ellipse cx="410" cy="790" rx="72" ry="110" fill="#2f2525" stroke="#3b2d2d" stroke-width="16"/></g>
+  <g id="panda_leg_right"><ellipse cx="614" cy="790" rx="72" ry="110" fill="#2f2525" stroke="#3b2d2d" stroke-width="16"/></g>
+  <g id="panda_arm_left"><ellipse cx="352" cy="594" rx="74" ry="120" fill="#2f2525" stroke="#3b2d2d" stroke-width="16"/></g>
+  <g id="panda_arm_right"><ellipse cx="672" cy="594" rx="74" ry="120" fill="#2f2525" stroke="#3b2d2d" stroke-width="16"/></g>
+  <g id="panda_tail"><circle cx="740" cy="688" r="50" fill="#f6f0e4" stroke="#3b2d2d" stroke-width="16"/></g>
+  <g id="panda_head"><circle cx="512" cy="320" r="230" fill="#f6f0e4" stroke="#3b2d2d" stroke-width="16"/></g>
+  <g id="panda_ear_left"><circle cx="330" cy="140" r="78" fill="#2f2525" stroke="#3b2d2d" stroke-width="16"/></g>
+  <g id="panda_ear_right"><circle cx="694" cy="140" r="78" fill="#2f2525" stroke="#3b2d2d" stroke-width="16"/></g>
+  <g id="panda_eye_left"><ellipse cx="430" cy="336" rx="46" ry="64" fill="#3a2a2a"/></g>
+  <g id="panda_eye_right"><ellipse cx="594" cy="336" rx="46" ry="64" fill="#3a2a2a"/></g>
+  <g id="panda_eyelid_left"><path d="M384 324 Q430 292 476 324" fill="none" stroke="#3b2d2d" stroke-width="10"/></g>
+  <g id="panda_eyelid_right"><path d="M548 324 Q594 292 640 324" fill="none" stroke="#3b2d2d" stroke-width="10"/></g>
+  <g id="panda_brow_left"><path d="M388 250 Q430 232 472 250" fill="none" stroke="#3b2d2d" stroke-width="12"/></g>
+  <g id="panda_brow_right"><path d="M552 250 Q594 232 636 250" fill="none" stroke="#3b2d2d" stroke-width="12"/></g>
+  <g id="panda_cheek_left"><circle cx="352" cy="412" r="34" fill="#f7c6bd" opacity="0.65"/></g>
+  <g id="panda_cheek_right"><circle cx="672" cy="412" r="34" fill="#f7c6bd" opacity="0.65"/></g>
+  <g id="panda_mouth"><path d="M470 432 Q512 472 554 432" fill="none" stroke="#3b2d2d" stroke-width="12" stroke-linecap="round"/></g>
+</svg>

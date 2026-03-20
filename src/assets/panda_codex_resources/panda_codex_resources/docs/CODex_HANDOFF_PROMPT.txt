@@ -1,0 +1,13 @@
+你可以把下面这段话直接发给 Codex：
+
+请基于本目录中的 `manifests/panda-animation-manifest.json`、`manifests/panda-home-scene.json` 与 `src/pandaAssetMap.ts`，
+在 React Native / Expo 项目中实现一个 Panda Home Companion 组件。
+
+要求：
+1. 默认显示 idle。
+2. 每 6~10 秒随机切换为 walk / wave / sit / play / eat_bamboo / sleep 中之一。
+3. walk 使用 8 帧序列循环播放。
+4. sleep 与 idle 要带轻微上下呼吸感。
+5. 用户点击熊猫时，优先触发 wave；再次点击时触发 happy/play。
+6. 代码拆分成组件、状态机、资源映射三层。
+7. 资源路径保持相对路径可替换。

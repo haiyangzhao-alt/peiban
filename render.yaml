@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: xinlingdao-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 10000
+      - key: DATABASE_URL
+        fromDatabase:
+          name: xinlingdao-db
+          property: connectionString
+      - key: CORS_ORIGIN
+        value: capacitor://localhost,http://localhost,http://127.0.0.1,https://localhost
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: glm-5-turbo
+      - key: OPENAI_BASE_URL
+        value: https://api.z.ai/api/paas/v4/
+
+databases:
+  - name: xinlingdao-db
+    plan: free
+    databaseName: xinlingdao
+    user: xinlingdao

@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "character_id": "panda",
+    "version": "1.0.0",
+    "renderer": "lottie/dotlottie"
+  },
+  "allowed_animations": [
+    {
+      "id": "idle",
+      "duration_ms": 2000,
+      "loop": true,
+      "fps": 30,
+      "layers": [
+        "body",
+        "head",
+        "eyelid_left",
+        "eyelid_right",
+        "arm_left",
+        "arm_right",
+        "shadow"
+      ]
+    },
+    {
+      "id": "blink",
+      "duration_ms": 1200,
+      "loop": true,
+      "fps": 30,
+      "layers": [
+        "eyelid_left",
+        "eyelid_right",
+        "eye_left",
+        "eye_right"
+      ]
+    },
+    {
+      "id": "sleep",
+      "duration_ms": 2400,
+      "loop": true,
+      "fps": 30,
+      "layers": [
+        "body",
+        "head",
+        "eyelid_left",
+        "eyelid_right",
+        "shadow"
+      ]
+    },
+    {
+      "id": "interact_wave",
+      "duration_ms": 1600,
+      "loop": false,
+      "fps": 30,
+      "layers": [
+        "arm_right",
+        "head",
+        "body",
+        "shadow"
+      ]
+    },
+    {
+      "id": "interact_hug",
+      "duration_ms": 1800,
+      "loop": false,
+      "fps": 30,
+      "layers": [
+        "arm_left",
+        "arm_right",
+        "head",
+        "body",
+        "shadow"
+      ]
+    }
+  ],
+  "performance_limits": {
+    "max_layers": 30,
+    "max_file_size_kb_each": 180,
+    "avoid": [
+      "gaussian blur",
+      "large masks",
+      "complex trim-path abuse",
+      "raster image sequence inside lottie"
+    ]
+  },
+  "state_map": {
+    "home.idle": "idle",
+    "home.sleep": "sleep",
+    "chat.typing_wait": "blink",
+    "user_tap": "interact_wave"
+  }
+}

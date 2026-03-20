@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Companion Designer"
+  short_description: "Design memorable, emotionally sticky AI companions."
+  default_prompt: "Use $ai-companion-designer to design a distinct AI companion system for this product."

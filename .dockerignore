@@ -1,0 +1,17 @@
+node_modules
+dist
+android
+.git
+.codex-logs
+tmp_*.zip
+.env
+*.log
+coverage
+public
+src
+skills
+scripts
+README.md
+eslint.config.js
+vite.config.js
+capacitor.config.json

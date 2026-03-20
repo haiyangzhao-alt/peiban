@@ -1,0 +1,17 @@
+{
+  "character_base": "cute panda mascot for a mobile AI companion app, gentle healing patient emotionally comforting, warm cream-white fur, soft black ears, kind sleepy eyes, warm small smile, slightly chubby compact body, shared mascot style, vector-friendly, animation-ready, white background",
+  "expressions": {
+    "happy": "same panda mascot, happy expression, bright eyes, little bounce feeling, shared mascot style, white background",
+    "sad": "same panda mascot, gentle sad expression, comforting look, not distressed, shared mascot style, white background",
+    "thinking": "same panda mascot, thoughtful expression, one paw near mouth, shared mascot style, white background",
+    "sleepy": "same panda mascot, eyes closed, sleepy calm smile, shared mascot style, white background",
+    "surprised": "same panda mascot, soft surprised expression, round eyes, still cute and safe, shared mascot style, white background",
+    "blush": "same panda mascot, shy comforting expression, subtle blush, shared mascot style, white background"
+  },
+  "actions": {
+    "idle": "same panda mascot, idle pose, front view, relaxed standing or sitting posture, gentle breathing feeling, balanced symmetrical design, suitable for looping idle animation",
+    "walk_cycle": "same panda mascot, walk cycle sheet, 8 frames, side view, clean silhouette, compact cute steps, consistent proportions, white background",
+    "sleep": "same panda mascot, curled sleepy resting pose, loopable breathing feeling, white background",
+    "eat_bamboo": "same panda mascot, holding bamboo, tiny chewing motion reference, white background"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "character_id": "panda",
+    "version": "1.0.0"
+  },
+  "sheet_spec": {
+    "frame_width": 256,
+    "frame_height": 256,
+    "walk": {
+      "frames": 8,
+      "fps": 12,
+      "loop": true,
+      "atlas_columns": 4,
+      "atlas_rows": 2
+    },
+    "idle": {
+      "frames": 6,
+      "fps": 8,
+      "loop": true,
+      "atlas_columns": 3,
+      "atlas_rows": 2
+    },
+    "sleep": {
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "atlas_columns": 3,
+      "atlas_rows": 2
+    },
+    "interact": {
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "atlas_columns": 3,
+      "atlas_rows": 2
+    }
+  },
+  "anchor_points": {
+    "character_feet": {
+      "x": 128,
+      "y": 224
+    },
+    "body_center": {
+      "x": 128,
+      "y": 140
+    },
+    "shadow_center": {
+      "x": 128,
+      "y": 230
+    }
+  },
+  "naming": {
+    "frame": "panda_{anim}_f{index:02d}_v1.png",
+    "atlas": "panda_{anim}_atlas_v1.png"
+  }
+}

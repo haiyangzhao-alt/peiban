@@ -1,0 +1,17 @@
+请按以下规则把熊猫资源接入 APP：
+
+1. 先读取 `src/pandaMasterAssetMap.ts`
+2. 房间移动使用 sprite atlas，不要用 lottie 播放 walk
+3. 近景 idle / blink / sleep / interact_wave 可以优先接 lottie 占位
+4. 房间坐标按 `specs/room/panda-room-coordinate-standard.json`
+5. 角色逻辑坐标使用脚底锚点，不使用图片左上角
+6. 后续美术替换时，文件名和接口保持不变
+
+当前这是正式母版规范包，不是最终精修母版。
+请优先把：
+- idle
+- walk
+- sleep
+- interact
+- room hotspot pathing
+接成完整状态机。
