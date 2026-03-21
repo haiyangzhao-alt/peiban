@@ -17,12 +17,17 @@ const subEmotionRules = [
   { key: 'insomnia', keywords: ['睡不好', '失眠', '睡不着'] },
   { key: 'grief', keywords: ['失去', '离开', '告别'] },
   { key: 'frustration', keywords: ['烦', '受不了', '崩了'] },
+  { key: 'avoidance', keywords: ['不敢开始', '拖延', '躲起来', '逃开'] },
+  { key: 'shutdown', keywords: ['提不起劲', '什么都不想做', '不想动', '没精神'] },
 ]
 
 const riskRules = [
   { level: 'crisis', keywords: ['不想活', '自杀', '结束生命', '伤害自己', '活不下去'] },
   { level: 'high', keywords: ['崩溃', '绝望', '消失', '撑不住了'] },
-  { level: 'elevated', keywords: ['睡不好', '一直焦虑', '压力很大', '很孤独'] },
+  {
+    level: 'elevated',
+    keywords: ['睡不好', '一直焦虑', '压力很大', '很孤独', '提不起劲', '什么都不想做', '撑不住'],
+  },
 ]
 
 export function analyzeEmotion(userText, previousRecords = []) {
@@ -33,6 +38,13 @@ export function analyzeEmotion(userText, previousRecords = []) {
     .map((rule) => rule.key)
 
   const keywordHits = subEmotions.length
+  const lowEnergyHit =
+    userText.includes('提不起劲') ||
+    userText.includes('什么都不想做') ||
+    userText.includes('不想动') ||
+    userText.includes('没精神')
+  const avoidanceHit =
+    userText.includes('不敢开始') || userText.includes('拖延') || userText.includes('躲起来')
   const intensity = Math.min(
     100,
     Math.max(
@@ -41,6 +53,8 @@ export function analyzeEmotion(userText, previousRecords = []) {
         Math.abs(signals.valence) * 0.55 +
           signals.arousal * 0.3 +
           keywordHits * 8 +
+          (lowEnergyHit ? 10 : 0) +
+          (avoidanceHit ? 8 : 0) +
           (userText.length > 24 ? 8 : 0),
       ),
     ),

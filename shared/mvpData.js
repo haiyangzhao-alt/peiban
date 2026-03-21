@@ -594,12 +594,21 @@ export const defaultMessages = [
 ]
 
 const emotionRules = [
-  { type: 'sadness', keywords: ['难过', '伤心', '委屈', '想哭', '低落'] },
-  { type: 'anxiety', keywords: ['焦虑', '紧张', '害怕', '担心', '压力'] },
+  {
+    type: 'sadness',
+    keywords: ['难过', '伤心', '委屈', '想哭', '低落', '撑不住', '躲起来', '好想消失'],
+  },
+  {
+    type: 'anxiety',
+    keywords: ['焦虑', '紧张', '害怕', '担心', '压力', '不敢开始', '怕做不好', '怕失败'],
+  },
   { type: 'loneliness', keywords: ['孤独', '一个人', '没人', '想陪', '寂寞'] },
   { type: 'joy', keywords: ['开心', '高兴', '幸福', '顺利', '喜欢'] },
   { type: 'anger', keywords: ['生气', '愤怒', '火大', '讨厌', '崩溃'] },
-  { type: 'fatigue', keywords: ['累', '疲惫', '没力气', '困', '撑不住'] },
+  {
+    type: 'fatigue',
+    keywords: ['累', '疲惫', '没力气', '困', '提不起劲', '什么都不想做', '不想动', '没精神'],
+  },
 ]
 
 export function detectEmotion(text) {
